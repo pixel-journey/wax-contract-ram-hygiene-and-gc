@@ -1,0 +1,13 @@
+{
+  "name": "wax-contract-ram-hygiene-and-gc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational WAX/Antelope RAM hygiene and paginated GC contract",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

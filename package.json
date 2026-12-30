@@ -1,0 +1,9 @@
+{
+  "name": "wax-contract-ram-hygiene-and-gc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Educational RAM hygiene skeleton. Not deployed.",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" }
+}

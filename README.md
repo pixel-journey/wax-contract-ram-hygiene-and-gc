@@ -25,6 +25,8 @@ Educational WAX/Antelope patterns for contracts that store rows without leaking 
 | `docs/RAM-PAYER.md` | Who pays, who is refunded |
 | `docs/GC-BOUNDS.md` | Why GC must be paged |
 
+A `gc` request of `0` is rewritten to the hard cap `50`. The expiry second is still live. `npm test` mirrors `expiry.hpp`. [docs/ZERO-IS-THE-CAP.md](docs/ZERO-IS-THE-CAP.md). The C++ is still uncompiled.
+
 ## Related
 
 - [wax-contract-testing-patterns](https://github.com/pixel-journey/wax-contract-testing-patterns)

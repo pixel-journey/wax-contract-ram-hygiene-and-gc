@@ -14,7 +14,7 @@ An unbounded loop over a table fails the transaction when CPU runs out, and it f
 
 Call `gc` again on the next transaction if the return count equals the cap. Do not raise the cap until a testnet trace shows headroom under the chain CPU limit.
 
-Pure helpers live in `contracts/include/expiry.hpp` so they can be tested without CDT. This repository does not ship those tests yet.
+Pure helpers live in `contracts/include/expiry.hpp`. `npm test` mirrors them. A request of `0` becomes the hard cap, not an empty sweep. See [ZERO-IS-THE-CAP.md](ZERO-IS-THE-CAP.md).
 
 ## What this page will not claim
 
